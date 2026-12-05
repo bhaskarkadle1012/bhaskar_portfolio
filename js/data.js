@@ -13,7 +13,7 @@ const skills = [
   ["Design", ["Figma","Adobe XD","Photoshop","Wireframes and user flows","High-fidelity mockups","Design tokens","Typography and colour"]],
   ["Build", ["HTML5","CSS3","JavaScript","React.js","Bootstrap 5","Tailwind CSS","WordPress"]],
   ["UX practice", ["Requirements gathering","Usability testing","UX reviews","Responsive, mobile-first","Cross-browser testing"]],
-  ["Workflow", ["Git","Component libraries","Stakeholder presentations","Generative AI for prototyping"]]
+  ["Workflow", ["Git","Component libraries","Stakeholder presentations","Claude Code","ChatGPT","Gemini"]]
 ];
 
 const jobs = [
