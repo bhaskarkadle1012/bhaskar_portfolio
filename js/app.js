@@ -90,17 +90,39 @@ function Projects() {
         h("div", { className:"mt-4" }, h("a", { className:"btn btn-ink", href:p.url, target:"_blank", rel:"noopener" }, "Open live site"))))));
 }
 
+const aboutLayers = [
+  { name:"Designer", hint:"Wireframes, flows, Figma mockups", title:"I start with the user, then the pixels",
+    text:"I begin with requirements and sketches, then move through wireframes, user flows and high-fidelity mockups. Hierarchy, type and colour do the work, not decoration.",
+    props:[["Starts with","Requirements, sketches, user flows"],["Delivers","Wireframes, mockups, prototypes"],["Tools","Figma, Adobe XD, Photoshop"]] },
+  { name:"Developer", hint:"React, Bootstrap, WordPress", title:"I build what I design",
+    text:"I turn the design into HTML, CSS and JavaScript so what ships matches the mockup. I work closely with product managers and engineers, and show drafts early.",
+    props:[["Builds with","HTML5, CSS3, JavaScript, React.js, Bootstrap 5"],["Newest","WordPress"],["Checks","Responsive layouts, cross-browser"]] },
+  { name:"Creator", hint:"Logos, video, AI art reels", title:"I make things for fun too",
+    text:"Outside product work, I occasionally design logos and edit video, and I run an Instagram page of AI art reels about me and my best friend. It keeps my eye for visual detail and social content sharp.",
+    props:[["Makes","Logos, video edits, AI art reels"],["Shares on","Instagram"],["Knows","Social media content"]] }
+];
+
 function About() {
+  const [i, setI] = useState(0);
+  const l = aboutLayers[i];
   return h(Frame, { id:"about", tag:"About" },
-    h("div", { className:"row g-5" },
+    h("div", { className:"row g-4" },
+      h("div", { className:"col-lg-5" },
+        h("h2", null, "Three layers, one person"),
+        h("p", { className:"sub" }, "Select a layer to see how I work."),
+        h("div", { className:"plist", role:"tablist", "aria-label":"About layers" },
+          aboutLayers.map((x, n) => h("button", { key:x.name, role:"tab", "aria-selected":n===i, className:"pbtn" + (n===i ? " on" : ""), onClick:() => setI(n) },
+            h("b", null, x.name), h("span", null, x.hint)))),
+        h("div", { className:"edu mt-4" },
+          h("h3", null, "B.Tech, Computer Science & Engineering"),
+          h("p", null, "TKR College of Engineering and Technology, Hyderabad"),
+          h("p", null, "2017 to 2021"))),
       h("div", { className:"col-lg-7" },
-        h("h2", null, "Design and code, one handoff less"),
-        h("p", null, "I work on both sides of the handoff. I start from requirements and sketches, move through wireframes, user flows and high-fidelity Figma mockups, then build the result in HTML, CSS and JavaScript so what ships matches what was designed."),
-        h("p", null, "I work closely with product managers and engineers, show drafts to stakeholders early, and refine layouts from usability feedback and responsiveness testing.")),
-      h("div", { className:"col-lg-5" }, h("div", { className:"edu" },
-        h("h3", null, "B.Tech, Computer Science & Engineering"),
-        h("p", null, "TKR College of Engineering and Technology, Hyderabad"),
-        h("p", null, "2017 to 2021")))));
+        h("div", { className:"pdet", role:"tabpanel" },
+          h("h3", null, l.title),
+          h("p", { className:"mt-3" }, l.text),
+          h("dl", { className:"props" }, l.props.map(p =>
+            h(React.Fragment, { key:p[0] }, h("dt", null, p[0]), h("dd", null, p[1]))))))));
 }
 
 function Contact() {
