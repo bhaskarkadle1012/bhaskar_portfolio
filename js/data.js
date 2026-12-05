@@ -1,4 +1,4 @@
-const RESUME = "assets/Bhaskar_Kadle_UI_Developer_Resume.pdf";
+const RESUME = "assets/Bhaskar_Kadle_Resume.pdf";
 const EMAIL = "bhaskar.kadle@gmail.com";
 
 const links = [["Skills","skills"],["Experience","experience"],["Projects","projects"],["About","about"]];
