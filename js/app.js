@@ -30,9 +30,9 @@ function Hero() {
   return h("header", { className:"container hero", id:"top" },
     h("div", { className:"row align-items-center g-5" },
       h("div", { className:"col-lg-7" },
-        h("p", { className:"avail" }, h("span", { className:"dot" }), "Open to UI design and front-end roles"),
+        h("p", { className:"avail" }, h("span", { className:"dot" }), "Open to UI/UX design and front-end roles"),
         h("h1", null, "I design the screen, then I build it."),
-        h("p", { className:"lead" }, "I’m Bhaskar Kadle, a UI designer and front-end developer in Hyderabad. I take an interface from sketch to Figma prototype to working HTML, CSS and JavaScript, for gaming and fintech products."),
+        h("p", { className:"lead" }, "I’m Bhaskar Kadle, a Front-end developer and UI/UX designer in Hyderabad. I take an interface from sketch to Figma prototype to working HTML, CSS and JavaScript, for gaming and fintech products."),
         h("div", { className:"d-flex flex-wrap gap-3 mt-4" },
           h("a", { className:"btn btn-ink", href:"#projects" }, "See projects"),
           h("a", { className:"btn btn-line", href:RESUME, download:true }, "Download resume")),
@@ -53,7 +53,7 @@ function Frame(p) {
 
 function Skills() {
   return h(Frame, { id:"skills", tag:"Skills" },
-    h("h2", null, "Tools I design and build with"),
+    h("h2", null, "Tools I design and bld with"),
     h("p", { className:"sub" }, "Design and code in the same toolkit, so handoff is a conversation rather than a gap."),
     h("div", { className:"row g-4" }, skills.map(g =>
       h("div", { className:"col-md-6 grp", key:g[0] },
@@ -64,7 +64,7 @@ function Skills() {
 function Experience() {
   return h(Frame, { id:"experience", tag:"Experience" },
     h("h2", null, "Where I’ve worked"),
-    h("p", { className:"sub" }, "From UI design to owning a live platform’s redesign."),
+    h("p", { className:"sub" }, "From UI/UX design to owning a live platform’s redesign."),
     jobs.map(j => h("article", { className:"job", key:j.co + j.when },
       h("div", { className:"when" }, j.when),
       h("div", null, h("h3", null, j.role), h("p", { className:"co" }, j.co),
@@ -128,7 +128,7 @@ function About() {
 function Contact() {
   return h(Frame, { id:"contact", tag:"Contact", cls:"contact" },
     h("h2", null, "Have an interface that needs to be clearer?"),
-    h("p", { className:"sub" }, "I’m open to UI design and front-end roles, and to freelance projects."),
+    h("p", { className:"sub" }, "I’m open to UI/UX design and front-end roles, and to freelance projects."),
     h("div", { className:"d-flex flex-wrap gap-3" },
       h("a", { className:"btn btn-ink", href:"mailto:" + EMAIL }, "Email me"),
       h("a", { className:"btn btn-line", href:"tel:+918121482210" }, "Call +91 81214 82210"),
