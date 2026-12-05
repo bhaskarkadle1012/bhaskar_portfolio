@@ -618,3 +618,19 @@ footer {
         transition: none
     }
 }
+.props{
+    display:grid;
+    grid-template-columns:auto 1fr;
+    gap:8px 20px;
+    margin:22px 0 0;
+    padding-top:18px;
+    border-top:1px solid var(--line)
+}
+.props dt{
+    color:var(--muted);
+    font-weight:500
+}
+.props dd{
+    margin:0;
+    font-weight:600
+}
