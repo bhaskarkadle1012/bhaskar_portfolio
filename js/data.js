@@ -11,8 +11,8 @@ const facts = [
 
 const skills = [
   ["Design", ["Figma","Adobe XD","Photoshop","Wireframes and user flows","High-fidelity mockups","Design tokens","Typography and colour"]],
-  ["Build", ["HTML5","CSS3","JavaScript","React.js","Bootstrap 5","Tailwind CSS","WordPress"]],
-  ["UX practice", ["Requirements gathering","Usability testing","UX reviews","Responsive, mobile-first","Cross-browser testing"]],
+  ["Frontend", ["HTML5","CSS3","JavaScript","React.js","Bootstrap 5","Tailwind CSS","WordPress"]],
+  ["UI/UX", ["UI Design","UX Research","Requirements gathering","Usability testing","UX reviews","Responsive, mobile-first","Cross-browser testing"]],
   ["Workflow", ["Git","Component libraries","Stakeholder presentations","Claude Code","ChatGPT","Gemini"]]
 ];
 
@@ -25,7 +25,7 @@ const jobs = [
     "Designed fintech trading and eKYC interfaces for ICICI Bank, Axis Bank and Flattrade.",
     "Built a Figma component library and design system with design tokens, cutting prototyping time.",
     "Presented wireframes, flows and prototypes to product and engineering, and adjusted layouts after usability testing."] },
-  { role:"Freelance UX/Web Designer", co:"Freelance", when:"Jun 2023 to Apr 2024", pts:[
+  { role:"Freelance Frontend Developer", co:"Freelance", when:"Jun 2023 to Apr 2024", pts:[
     "Designed responsive, mobile-first interfaces for multiple clients, from requirements to delivery.",
     "Reached a 90% client satisfaction rate.",
     "Validated UI across Chrome, Firefox, Safari and Edge."] },
