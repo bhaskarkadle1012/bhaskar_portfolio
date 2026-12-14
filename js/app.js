@@ -130,9 +130,12 @@ function Contact() {
     h("h2", null, "Have an interface that needs to be clearer?"),
     h("p", { className:"sub" }, "I’m open to UI/UX design and front-end roles, and to freelance projects."),
     h("div", { className:"d-flex flex-wrap gap-3" },
-      h("a", { className:"btn btn-ink", href:"mailto:" + EMAIL }, "Email me"),
-      h("a", { className:"btn btn-line", href:"tel:+918121482210" }, "Call +91 81214 82210"),
-      h("a", { className:"btn btn-line", href:"https://www.linkedin.com/in/bhaskar-kadle-1090761b8", target:"_blank", rel:"noopener" }, "LinkedIn")));
+    h("a", { className:"btn btn-ink", href:"mailto:" + EMAIL },
+    h("i", { className:"bi bi-envelope-fill me-2", "aria-hidden":"true" }), "Email me"),
+    h("a", { className:"btn btn-line", href:"tel:+918121482210" },
+    h("i", { className:"bi bi-telephone-fill me-2", "aria-hidden":"true" }), "Call +91 81214 82210"),
+    h("a", { className:"btn btn-line", href:"https://www.linkedin.com/in/bhaskar-kadle-1090761b8", target:"_blank", rel:"noopener" },
+    h("i", { className:"bi bi-linkedin me-2", "aria-hidden":"true" }), "LinkedIn")));
 }
 
 function App() {
