@@ -53,7 +53,7 @@ function Frame(p) {
 
 function Skills() {
   return h(Frame, { id:"skills", tag:"Skills" },
-    h("h2", null, "Tools I design and bld with"),
+    h("h2", null, "Tools I design and build with"),
     h("p", { className:"sub" }, "Design and code in the same toolkit, so handoff is a conversation rather than a gap."),
     h("div", { className:"row g-4" }, skills.map(g =>
       h("div", { className:"col-md-6 grp", key:g[0] },
