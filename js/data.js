@@ -48,11 +48,11 @@ const projects = [
       "Standardised game thumbnail sizes and converted JPG and PNG images to WebP, which gave consistent visuals and a lighter image payload.",
       "Added voice-based search so players can find games more easily, and integrated Google Ads for monetisation."
     ],
-    tags:["HTML5","CSS3","JavaScript","WebP","Google Lighthouse"] },
+    tags:["HTML5","CSS3","JavaScript","PHP","MySQL","WebP","Google Lighthouse"] },
   { name:"Axis Bank eKYC", kind:"Mobile-first onboarding flow", co:"Innodigital Solutions", url:"https://office.innodigital.in/axis-ekyc/mobile",
     result:"Mobile-first eKYC journey for Axis Bank",
     pts:["Designed and prototyped the flow in Figma with clear steps and readable forms.","Used accessible patterns for inputs and feedback."],
-    tags:["Figma","Prototyping","HTML5","CSS3"] },
+    tags:["HTML5","CSS3","Bootstrap","Figma","Prototyping"] },
   { name:"ABM eKYC", kind:"eKYC onboarding portal", co:"Innodigital Solutions", url:"https://office.innodigital.in/abm-ekyc",
     result:"Responsive eKYC portal built at Innodigital",
     pts:["Built the interface for the ABM eKYC journey with clear steps and readable forms.","Kept screens responsive and consistent across browsers."],
