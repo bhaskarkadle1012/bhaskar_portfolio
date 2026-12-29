@@ -17,10 +17,14 @@ const skills = [
 ];
 
 const jobs = [
-  { role:"Web Developer & UX Designer", co:"7Seas Entertainment Ltd, Hyderabad", when:"May 2025 to May 2026", pts:[
-    "Owned design and front-end work for the redesign of onlinerealgames.com, from requirements and user flows to high-fidelity mockups and built pages.",
-    "Analysed user behaviour to find friction points, then simplified layouts and task flows.",
-    "Applied responsive design and layout simplification for a 30% improvement in performance and responsiveness."] },
+  { role:"Web Developer & UX Designer", co:"7Seas Entertainment Ltd, Hyderabad", when:"May 2025 to May 2026",
+    pts:[
+      "Sole web developer for onlinerealgames.com, owning the design, front-end work and deployment of a live gaming platform.",
+      "Published new games every week and managed website updates and content uploads.",
+      "Proposed seasonal concepts to game designers and coordinated festival-themed releases ahead of each festival.",
+      "Worked with game designers on game UI and gave feedback to improve the player experience.",
+      "Used AI tools for development and troubleshooting, and validated every change before deployment."
+    ] },
   { role:"Frontend Developer", co:"Innodigital Solutions Pvt Ltd, Hyderabad", when:"May 2024 to Oct 2024", pts:[
     "Designed fintech trading and eKYC interfaces for ICICI Bank, Axis Bank and Flattrade.",
     "Built a Figma component library and design system with design tokens, cutting prototyping time.",
@@ -36,9 +40,15 @@ const jobs = [
 
 const projects = [
   { name:"Online Real Games", kind:"Gaming platform UX overhaul", co:"7Seas Entertainment", url:"https://onlinerealgames.com",
-    result:"30% improvement in performance and responsiveness",
-    pts:["Redesigned core user flows, page layouts and UI components for a live gaming platform.","Built the redesign in front-end code.","Simplified task flows after analysing where users got stuck."],
-    tags:["Figma","HTML5","CSS3","JavaScript"] },
+    result:"30% performance improvement, validated with Lighthouse and PageSpeed Insights",
+    pts:[
+      "Independently handled the redesign, enhancement and deployment of a live gaming website as its sole web developer.",
+      "Improved performance by 30%, measured with Google Lighthouse and Google PageSpeed Insights.",
+      "Found and fixed a memory leak that slowed the site after long sessions. AI tools helped with diagnosis, and I reviewed every change before deployment.",
+      "Standardised game thumbnail sizes and converted JPG and PNG images to WebP, which gave consistent visuals and a lighter image payload.",
+      "Added voice-based search so players can find games more easily, and integrated Google Ads for monetisation."
+    ],
+    tags:["HTML5","CSS3","JavaScript","WebP","Google Lighthouse"] },
   { name:"Axis Bank eKYC", kind:"Mobile-first onboarding flow", co:"Innodigital Solutions", url:"https://office.innodigital.in/axis-ekyc/mobile",
     result:"Mobile-first eKYC journey for Axis Bank",
     pts:["Designed and prototyped the flow in Figma with clear steps and readable forms.","Used accessible patterns for inputs and feedback."],
