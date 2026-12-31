@@ -1,6 +1,6 @@
 // Edit your content here. The page layout lives in js/app.js.
 
-const RESUME = "assets/Bhaskar_Kadle_UI_Developer_Resume.pdf";
+const RESUME = "assets/Bhaskar_Kadle_Frontend_UIUX_Resume.pdf";
 const EMAIL = "bhaskar.kadle@gmail.com";
 const GITHUB = "https://github.com/bhaskarkadle1012";
 const LINKEDIN = "https://www.linkedin.com/in/bhaskar-kadle-1090761b8";
